@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — VM PASS | INTECH TECHNOLOGY</title>
+  <meta name="description" content="Frequently asked questions about VM Pass installation, usage, and troubleshooting.">
+  <link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/running-border.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/navigation.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-link" href="index.html">
+        <img src="../assets/logo.svg" alt="VM Pass emblem">
+        <span class="brand-text">
+          <strong>VM PASS</strong>
+          <span>INTECH TECHNOLOGY</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="documentation.html">Docs</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="company.html">Company</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="doc-search-input" class="search-input" type="search" placeholder="Search docs... (Ctrl+K)" aria-label="Search documentation">
+          <div id="doc-search-results" class="search-results" role="region" aria-label="Search results"></div>
+        </div>
+        <button class="icon-btn" type="button" data-motion-toggle aria-pressed="false" title="Toggle border animations">Motion On</button>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">☀</button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-open aria-label="Open navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-backdrop" data-menu-close></div>
+    <aside class="mobile-panel" aria-label="Mobile navigation">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.6rem;">
+        <strong>All Documentation Pages</strong>
+        <button class="icon-btn" type="button" data-menu-close aria-label="Close navigation menu">✕</button>
+      </div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About VM Pass</a>
+      <a href="features.html">Features</a>
+      <a href="download.html">Download Center</a>
+      <a href="installation.html">Installation Guide</a>
+      <a href="documentation.html">User Documentation</a>
+      <a href="accounts.html">Account Management</a>
+      <a href="import.html">Import Center</a>
+      <a href="backup.html">Backup & Restore</a>
+      <a href="security.html">Security & Privacy</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="troubleshooting.html">Troubleshooting</a>
+      <a href="support.html">Support Center</a>
+      <a href="contribute.html">Contribution</a>
+      <a href="company.html">Intech Technology</a>
+    </aside>
+  </div>
+
+  <main class="main-wrap">
+    <div class="container">
+      <div class="page-perimeter rb-faq page-enter">
+        <span class="rb-corner rb-corner--tl" aria-hidden="true"></span>
+        <span class="rb-corner rb-corner--tr" aria-hidden="true"></span>
+        <span class="rb-corner rb-corner--br" aria-hidden="true"></span>
+        <span class="rb-corner rb-corner--bl" aria-hidden="true"></span>
+        <div class="page-surface">
+          <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span aria-current="page">FAQ</span></nav>
+
+          <section class="section-head">
+            <span class="eyebrow">PAGE 12 · Q&amp;A</span>
+            <h1>Frequently Asked <span class="gradient-text">Questions</span></h1>
+            <p>Click any question below to expand the answer, or filter by topic.</p>
+          </section>
+
+          <div data-filter-group>
+            <div class="filter-bar">
+              <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+              <button class="filter-btn" type="button" data-filter="install">Installation</button>
+              <button class="filter-btn" type="button" data-filter="data">Accounts &amp; Backup</button>
+              <button class="filter-btn" type="button" data-filter="sec">Security</button>
+            </div>
+            <div class="faq-list">
+              <div class="faq-item is-open" data-category="install">
+                <button class="faq-q" type="button" aria-expanded="true">Which Windows versions does VM Pass v1.1 support?</button>
+                <div class="faq-a">VM Pass v1.1 targets Windows 7, Windows 8, Windows 8.1, Windows 10, and Windows 11.</div>
+              </div>
+              <div class="faq-item" data-category="install">
+                <button class="faq-q" type="button" aria-expanded="false">Where should I download VM Pass safely?</button>
+                <div class="faq-a">Download <code>VM-Pass-Setupv1.1.exe</code> only from the official GitHub Releases page at <code>github.com/intechgruop/vmpassword/releases/latest</code>.</div>
+              </div>
+              <div class="faq-item" data-category="data">
+                <button class="faq-q" type="button" aria-expanded="false">What import file formats are supported?</button>
+                <div class="faq-a">Confirm the exact supported extensions in your VM Pass v1.1 import screen or repository source code before running bulk imports.</div>
+              </div>
+              <div class="faq-item" data-category="data">
+                <button class="faq-q" type="button" aria-expanded="false">How often should I back up my vault data?</button>
+                <div class="faq-a">Create a backup before every app upgrade, major cleanup, or bulk import — and periodically keep an offline copy separate from your main drive.</div>
+              </div>
+              <div class="faq-item" data-category="sec">
+                <button class="faq-q" type="button" aria-expanded="false">Should I paste real account records when opening a GitHub issue?</button>
+                <div class="faq-a">Never. Always redact personal emails, passwords, tokens, and real screenshots before submitting bug reports or support requests.</div>
+              </div>
+            </div>
+          </div>
+
+          <section class="related-strip" aria-label="Related documentation">
+            <h4 style="margin-bottom:.2rem;">Explore Related Pages</h4>
+            <div class="related-links">
+          <a href="troubleshooting.html">Troubleshooting</a>
+          <a href="support.html">Support Center</a>
+          <a href="contribute.html">Contribution</a>
+              <a href="https://github.com/intechgruop/vmpassword/releases/latest" target="_blank" rel="noopener">GitHub Releases ↗</a>
+            </div>
+          </section>
+
+          <nav class="pager" aria-label="Page navigation"><a href="changelog.html"><small>← Previous</small><strong>Changelog</strong></a><a class="next" href="troubleshooting.html"><small>Next →</small><strong>Troubleshooting</strong></a></nav>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="../assets/logo.svg" alt="VM Pass">
+            <div>
+              <strong style="display:block;">INTECH TECHNOLOGY</strong>
+              <span class="text-xs text-muted">INNOVATION. TECHNOLOGY. DIGITAL EXCELLENCE.</span>
+            </div>
+          </div>
+          <p class="text-sm text-muted">VM PASS — Your Digital Identity. One Secure Vault. Official multi-page documentation for Windows desktop release v1.1.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="about.html">About VM Pass</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="download.html">Download Center</a></li>
+            <li><a href="changelog.html">Changelog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Documentation</h4>
+          <ul>
+            <li><a href="installation.html">Installation Guide</a></li>
+            <li><a href="documentation.html">User Documentation</a></li>
+            <li><a href="accounts.html">Account Management</a></li>
+            <li><a href="backup.html">Backup &amp; Restore</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="security.html">Security &amp; Privacy</a></li>
+            <li><a href="troubleshooting.html">Troubleshooting</a></li>
+            <li><a href="support.html">Support Center</a></li>
+            <li><a href="https://github.com/intechgruop/vmpassword" target="_blank" rel="noopener">GitHub Repository ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© INTECH TECHNOLOGY — VM PASS Documentation (Release v1.1)</span>
+        <span>Supported OS: Windows 7, 8, 8.1, 10, 11 · GitHub Pages Ready</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="../js/theme.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/interactions.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
