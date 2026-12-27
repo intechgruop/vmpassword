@@ -1,0 +1,41 @@
+/* Page 01: Home Hero & Landing Composition */
+.hero-split {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 2.2rem;
+  align-items: center;
+  padding: 0.75rem 0 1.4rem;
+}
+.hero-lead { font-size: 1.08rem; max-width: 58ch; }
+.hero-logo-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.8rem;
+  border-radius: 22px;
+  background: radial-gradient(circle at 50% 35%, rgba(56, 189, 248, 0.16), rgba(15, 23, 42, 0.25));
+  border: 1px solid var(--border-strong);
+  text-align: center;
+}
+.hero-logo-stage img.main-logo {
+  width: min(270px, 100%);
+  border-radius: 20px;
+  box-shadow: 0 16px 40px -12px rgba(6, 182, 212, 0.4);
+}
+.stat-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.8rem;
+}
+.stat-pill {
+  padding: 0.95rem 1rem;
+  border-radius: 14px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  text-align: center;
+}
+.stat-pill strong { display: block; font-size: 1.15rem; color: var(--text-primary); }
+.stat-pill span { font-size: 0.8rem; color: var(--text-muted); }
+@media (max-width: 860px) { .stat-strip { grid-template-columns: repeat(2, 1fr); } }

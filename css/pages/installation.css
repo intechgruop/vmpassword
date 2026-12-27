@@ -1,0 +1,22 @@
+/* Page 05: Step-by-Step Installation Timeline */
+.step-list { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1.1rem; }
+.step-item {
+  display: grid;
+  grid-template-columns: 46px 1fr;
+  gap: 1.1rem;
+  padding: 1.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+}
+.step-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+}

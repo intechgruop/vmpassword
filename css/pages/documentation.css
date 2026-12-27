@@ -1,0 +1,16 @@
+/* Page 06: Documentation Reader */
+.doc-layout { display: grid; grid-template-columns: 260px 1fr; gap: 2rem; align-items: start; }
+.doc-sidebar {
+  position: sticky;
+  top: 86px;
+  padding: 1.2rem;
+  border-radius: 16px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+}
+.doc-sidebar h4 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--brand-sky); margin-bottom: 0.75rem; }
+.doc-toc { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.35rem; }
+.doc-toc a { display: block; padding: 0.38rem 0.65rem; border-radius: 8px; font-size: 0.87rem; color: var(--text-secondary); text-decoration: none; }
+.doc-toc a:hover, .doc-toc a.is-active { background: rgba(56, 189, 248, 0.12); color: var(--text-primary); }
+.doc-article section { scroll-margin-top: 90px; padding-bottom: 1.6rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 1.6rem; }
+.doc-article section:last-child { border-bottom: none; margin-bottom: 0; }

@@ -1,0 +1,3 @@
+/* Page 03: Interactive Feature Showcase */
+.feature-card[hidden] { display: none !important; }
+.feature-meta { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.65rem; }

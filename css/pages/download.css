@@ -1,0 +1,14 @@
+/* Page 04: Software Download Dashboard */
+.download-grid { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 1.5rem; align-items: start; }
+.asset-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 1.4rem;
+  border-radius: 18px;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  background: linear-gradient(155deg, rgba(16, 185, 129, 0.08), var(--bg-card));
+}
+.asset-name { font-family: var(--font-mono); font-size: 0.96rem; font-weight: 700; color: var(--text-primary); word-break: break-all; }
+.os-chip-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+.os-chip { padding: 0.4rem 0.85rem; border-radius: 10px; border: 1px solid var(--border-subtle); background: var(--bg-card); font-size: 0.85rem; font-weight: 600; }

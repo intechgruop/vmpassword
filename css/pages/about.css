@@ -1,0 +1,18 @@
+/* Page 02: Editorial Technology Layout */
+.editorial-hero { max-width: 780px; margin-bottom: 2rem; }
+.pillar-row {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 1.25rem;
+  padding: 1.35rem;
+  border-radius: 16px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  margin-bottom: 1rem;
+}
+.pillar-num {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--brand-purple);
+  line-height: 1;
+}
