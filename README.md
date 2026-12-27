@@ -1,222 +1,79 @@
-
 <div align="center">
 
-# 🔐 VM PASS
+<img src="assets/animations/running-border.gif" alt="INTECH TECHNOLOGY — VM PASS Animated Header" width="100%" />
 
-### YOUR DIGITAL IDENTITY. ONE SECURE VAULT.
+<br />
 
-**Manage your digital accounts. Organize your passwords. Simplify your digital life.**
+<img src="assets/banner.png" alt="VM PASS — Your Digital Identity. One Secure Vault." width="100%" />
 
-<p>
-  <a href="https://github.com/intechgruop/vmpassword/releases/latest">
-    <img src="https://img.shields.io/github/v/release/intechgruop/vmpassword?style=for-the-badge&color=6366f1&label=LATEST%20RELEASE" />
-  </a>
-  <a href="https://github.com/intechgruop/vmpassword">
-    <img src="https://img.shields.io/github/stars/intechgruop/vmpassword?style=for-the-badge&color=f59e0b" />
-  </a>
-  <img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows" />
-  <img src="https://img.shields.io/badge/Release-v1.1-10b981?style=for-the-badge" />
-</p>
+### **YOUR DIGITAL IDENTITY. ONE SECURE VAULT.**
+*One Vault. Multiple Accounts. Better Organization.*
 
-<p>
-  <a href="https://github.com/intechgruop/vmpassword/releases/latest">
-    <strong>⬇ DOWNLOAD VM PASS</strong>
-  </a>
-  &nbsp; • &nbsp;
-  <a href="#-features">Features</a>
-  &nbsp; • &nbsp;
-  <a href="#-installation">Installation</a>
-  &nbsp; • &nbsp;
-  <a href="#-documentation">Documentation</a>
-</p>
+[![Release](https://img.shields.io/badge/Release-v1.1-06b6d4?style=for-the-badge)](https://github.com/intechgruop/vmpassword/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-7%20%7C%208%20%7C%208.1%20%7C%2010%20%7C%2011-2563eb?style=for-the-badge)](docs/installation.md)
+[![Company](https://img.shields.io/badge/INTECH-TECHNOLOGY-0f172a?style=for-the-badge)](docs/company.md)
+[![Docs](https://img.shields.io/badge/Website-GitHub%20Pages%20Ready-8b5cf6?style=for-the-badge)](site/index.html)
+
+**[Download v1.1](https://github.com/intechgruop/vmpassword/releases/latest)** · **[Documentation](docs/index.md)** · **[Interactive Web Site](site/index.html)** · **[Report Issue](https://github.com/intechgruop/vmpassword/issues)**
 
 </div>
 
 ---
 
-## 🌐 About VM Pass
+> **GitHub Compatibility Note:** GitHub README/Markdown does not execute custom CSS or JavaScript animations. This repository provides **two synchronized systems**:
+> 1. **GitHub Markdown Documentation (`README.md` + `docs/`)** using static banners and a GitHub-supported animated GIF header (`assets/animations/running-border.gif`).
+> 2. **Animated Multi-Page Website (`site/`)** with true CSS running perimeter borders, dark/light theme switching, search, and responsive layouts ready for GitHub Pages.
 
-**VM Pass** is an all-in-one digital identity and password management application designed to help users organize their digital accounts in one convenient place.
+## Official Release Assets (v1.1)
 
-From social media accounts to email credentials and other digital services, VM Pass aims to make account organization easier through a unified desktop experience.
+| Asset | Description | Download |
+| :--- | :--- | :--- |
+| `VM-Pass-Setupv1.1.exe` | Windows desktop installer (Windows 7, 8, 8.1, 10, 11) | [GitHub Releases](https://github.com/intechgruop/vmpassword/releases/latest) |
+| `VM-Pass-Desktop-Documentation.pdf` | Companion desktop documentation manual | [GitHub Releases](https://github.com/intechgruop/vmpassword/releases/latest) |
 
-> One Vault. Multiple Accounts. Better Organization.
+## Documented Product Areas
 
----
+- **Account Management** — organize multiple digital and email accounts in one Windows desktop vault.
+- **Import Workflow** — structured workflow guidance (confirm exact supported file formats in your VM Pass v1.1 source code).
+- **Backup & Restore** — practical recommendations for maintaining offline backups and preventing accidental data loss.
+- **Windows Desktop Experience** — built for Windows 7, 8, 8.1, 10, and 11.
 
-## ✨ Features
+## Documentation Index
 
-### 🔐 Digital Account Management
-- Organize multiple digital accounts.
-- Manage account credentials.
-- Edit and update saved account information.
-- Keep account information structured.
+| Section | Markdown | Animated Web Page |
+| :--- | :--- | :--- |
+| Home / Overview | [docs/index.md](docs/index.md) | [site/index.html](site/index.html) |
+| About VM Pass | [docs/about.md](docs/about.md) | [site/about.html](site/about.html) |
+| Features | [docs/features.md](docs/features.md) | [site/features.html](site/features.html) |
+| Download Center | [docs/download.md](docs/download.md) | [site/download.html](site/download.html) |
+| Installation Guide | [docs/installation.md](docs/installation.md) | [site/installation.html](site/installation.html) |
+| User Guide | [docs/user-guide.md](docs/user-guide.md) | [site/documentation.html](site/documentation.html) |
+| Account Management | [docs/account-management.md](docs/account-management.md) | [site/accounts.html](site/accounts.html) |
+| Import Guide | [docs/import-guide.md](docs/import-guide.md) | [site/import.html](site/import.html) |
+| Backup & Restore | [docs/backup-restore.md](docs/backup-restore.md) | [site/backup.html](site/backup.html) |
+| Security & Privacy | [docs/security.md](docs/security.md) | [site/security.html](site/security.html) |
+| Changelog | [docs/changelog.md](docs/changelog.md) | [site/changelog.html](site/changelog.html) |
+| FAQ | [docs/faq.md](docs/faq.md) | [site/faq.html](site/faq.html) |
+| Troubleshooting | [docs/troubleshooting.md](docs/troubleshooting.md) | [site/troubleshooting.html](site/troubleshooting.html) |
+| Support Center | [docs/support.md](docs/support.md) | [site/support.html](site/support.html) |
+| Contributing | [docs/contributing.md](docs/contributing.md) | [site/contribute.html](site/contribute.html) |
+| Company Identity | [docs/company.md](docs/company.md) | [site/company.html](site/company.html) |
 
-### 🌍 Multi-Platform Account Organization
-- Social media accounts.
-- Email accounts.
-- Gaming accounts.
-- Website accounts.
-- Personal and student accounts.
-- Custom account categories.
+## Application Screenshots
 
-### 📂 Import & Backup
-- Import supported password files.
-- Organize imported account information.
-- Edit imported records.
-- Maintain backup copies of your vault.
+> Replace placeholder images in `assets/` (`dashboard.png`, `accounts.png`, `import.png`, `settings.png`) with genuine captures from VM Pass v1.1 (redacting any personal credentials first).
 
-*Import and backup capabilities depend on the installed application build.*
+| Dashboard Slot | Accounts Slot |
+| :---: | :---: |
+| ![Dashboard Placeholder](assets/dashboard.png) | ![Accounts Placeholder](assets/accounts.png) |
 
-### 🖥️ Desktop Experience
-- Dedicated Windows desktop application.
-- Simple account management interface.
-- Organized dashboard.
-- Designed for everyday use.
+## Security & Verification
 
----
-
-## 📸 Screenshots
-
-<div align="center">
-
-| Dashboard | Account Management |
-|:---:|:---:|
-| ![Dashboard](assets/dashboard.png) | ![Accounts](assets/accounts.png) |
-
-| Import System | Settings |
-|:---:|:---:|
-| ![Import](assets/import.png) | ![Settings](assets/settings.png) |
-
-</div>
-
-*Replace these sample image paths with your actual application screenshots.*
-
----
-
-## 💻 System Requirements
-
-| Requirement | Specification |
-|---|---|
-| Operating System | Windows 7 / 8 / 8.1 / 10 / 11 |
-| Architecture | 64-bit Windows |
-| Application | VM Pass Desktop |
-| Installation | Windows EXE Installer |
-
----
-
-## 🚀 Installation
-
-### Step 1 — Download
-
-Visit the official GitHub Releases page:
-
-**[Download VM Pass Latest Release](https://github.com/intechgruop/vmpassword/releases/latest)**
-
-### Step 2 — Install
-
-1. Download `VM-Pass-Setupv1.1.exe`.
-2. Open the downloaded installer.
-3. Follow the installation instructions.
-4. Launch VM Pass.
-
-### Step 3 — Start Organizing
-
-Start organizing your digital accounts in one place.
-
----
-
-## 📚 Documentation
-
-The desktop documentation is included with the release.
-
-| Resource | Description |
-|---|---|
-| Desktop Documentation | Application usage guide |
-| GitHub Repository | Source and project information |
-| GitHub Releases | Download application updates |
-
-**[View Documentation & Releases](https://github.com/intechgruop/vmpassword/releases)**
-
----
-
-## 🛡️ Security & Privacy
-
-Your digital accounts deserve responsible management.
-
-VM Pass emphasizes:
-- Organized credential management.
-- Careful handling of imported account files.
-- Responsible backup practices.
-- Privacy-conscious application design.
-
-**Security notice:** Do not share your passwords, vault files, recovery information, or unencrypted exports. Review the application's actual storage and encryption settings before storing sensitive credentials.
-
----
-
-## 🗺️ Roadmap
-
-- [x] Initial GitHub repository.
-- [x] Windows desktop release.
-- [x] Desktop documentation.
-- [ ] Enhanced account import experience.
-- [ ] Expanded account organization.
-- [ ] Improved backup and restore workflow.
-- [ ] More customization options.
-- [ ] Additional platform support.
-
-*Roadmap items may change as development progresses.*
-
----
-
-## 📦 Latest Release
-
-<div align="center">
-
-### VM PASS v1.1
-
-**Your Digital Identity. One Secure Vault.**
-
-[![Download](https://img.shields.io/badge/DOWNLOAD-VM%20PASS%20v1.1-6366f1?style=for-the-badge&logo=windows)](https://github.com/intechgruop/vmpassword/releases/latest)
-
-</div>
-
----
-
-## 🤝 Contributing
-
-We welcome suggestions, ideas, and contributions.
-
-1. Fork this repository.
-2. Create a new feature branch.
-3. Make your changes.
-4. Submit a Pull Request.
-
-For bugs or suggestions, visit [GitHub Issues](https://github.com/intechgruop/vmpassword/issues).
-
-**Never include real passwords or private vault data in an issue or pull request.**
-
----
-
-## 📬 Contact & Community
-
-- **GitHub:** [intechgruop](https://github.com/intechgruop)
-- **Repository:** [VM Pass](https://github.com/intechgruop/vmpassword)
-- **Releases:** [Download Center](https://github.com/intechgruop/vmpassword/releases)
-- **Issues:** [Report a Problem](https://github.com/intechgruop/vmpassword/issues)
+No unverified encryption algorithms, certifications, or release dates are claimed here. See [SECURITY.md](SECURITY.md) and [docs/security.md](docs/security.md).
 
 ---
 
 <div align="center">
-
-### 🔐 VM PASS
-
-**YOUR DIGITAL WORLD. UNDER ONE ROOF.**
-
-Organize • Manage • Protect
-
-© 2026 VM Pass. All rights reserved.
-
-<sub>Built for a more organized digital life.</sub>
-
+  <strong>INTECH TECHNOLOGY</strong> — <em>INNOVATION. TECHNOLOGY. DIGITAL EXCELLENCE.</em><br />
+  <a href="https://github.com/intechgruop/vmpassword">github.com/intechgruop/vmpassword</a>
 </div>
