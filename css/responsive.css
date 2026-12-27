@@ -1,0 +1,32 @@
+/* INTECH TECHNOLOGY — VM PASS Responsive Breakpoints (1920px → 360px) */
+@media (max-width: 1120px) {
+  .nav-links { display: none; }
+  .menu-toggle { display: inline-flex; }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: 1.2fr 1fr 1fr; }
+}
+
+@media (max-width: 860px) {
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-split, .doc-layout, .download-grid { grid-template-columns: 1fr !important; }
+  .doc-sidebar { position: static !important; }
+  .search-input { width: 140px; }
+  .search-input:focus { width: 170px; }
+}
+
+@media (max-width: 640px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 1.3rem; }
+  .search-wrap { display: none; }
+  .page-surface { padding: 1.25rem; }
+  .page-perimeter { --rb-radius: 18px; }
+  .btn-row .btn { width: 100%; }
+  .pager a { min-width: 100%; }
+  .pager .next { text-align: left; }
+}
+
+@media (max-width: 390px) {
+  .container { padding: 0 0.85rem; }
+  .brand-text strong { font-size: 0.9rem; }
+  .page-surface { padding: 1.05rem; }
+}

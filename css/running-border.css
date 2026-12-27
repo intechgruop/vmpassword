@@ -1,0 +1,204 @@
+/* =====================================================================
+   INTECH TECHNOLOGY — VM PASS RUNNING BORDER ANIMATION SYSTEM
+   Pure CSS @property rotating conic-gradient perimeter + traveling
+   edge light streaks + corner highlights + subtle pulse + reduced-motion.
+   Wraps the primary content container without interfering with text/nav.
+   ===================================================================== */
+
+@property --rb-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.page-perimeter {
+  --rb-c1: #06b6d4;
+  --rb-c2: #3b82f6;
+  --rb-c3: #8b5cf6;
+  --rb-glow: rgba(6, 182, 212, 0.34);
+  --rb-speed: 7s;
+  --rb-streak-speed: 5.5s;
+  --rb-radius: 26px;
+
+  position: relative;
+  border-radius: var(--rb-radius);
+  padding: 2.5px;
+  margin: 0 auto;
+  background: conic-gradient(
+    from var(--rb-angle),
+    transparent 0deg,
+    var(--rb-c1) 42deg,
+    var(--rb-c2) 96deg,
+    transparent 150deg,
+    transparent 185deg,
+    var(--rb-c3) 232deg,
+    var(--rb-c1) 288deg,
+    transparent 340deg
+  );
+  animation: rb-rotate var(--rb-speed) linear infinite;
+  box-shadow:
+    0 0 0 1px rgba(148, 163, 184, 0.12),
+    0 0 34px -8px var(--rb-glow),
+    var(--shadow-lg);
+  isolation: isolate;
+  transition: box-shadow 0.35s ease;
+}
+
+/* Soft outer rotating glow aura */
+.page-perimeter::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: calc(var(--rb-radius) + 4px);
+  background: conic-gradient(
+    from var(--rb-angle),
+    transparent 0deg,
+    var(--rb-c1) 50deg,
+    transparent 110deg,
+    transparent 200deg,
+    var(--rb-c3) 250deg,
+    transparent 320deg
+  );
+  filter: blur(14px);
+  opacity: 0.42;
+  z-index: -1;
+  pointer-events: none;
+  animation: rb-rotate var(--rb-speed) linear infinite, rb-pulse 4s ease-in-out infinite;
+}
+
+/* Traveling linear light streaks along top & bottom edges */
+.page-perimeter::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--rb-radius);
+  padding: 2px;
+  background:
+    linear-gradient(90deg, transparent 0%, var(--rb-c1) 48%, #ffffff 50%, var(--rb-c2) 52%, transparent 100%) top / 45% 2px no-repeat,
+    linear-gradient(270deg, transparent 0%, var(--rb-c3) 48%, #ffffff 50%, var(--rb-c1) 52%, transparent 100%) bottom / 45% 2px no-repeat;
+  animation: rb-streak var(--rb-streak-speed) ease-in-out infinite alternate;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.92;
+}
+
+.page-perimeter:hover {
+  box-shadow:
+    0 0 0 1px var(--rb-c1),
+    0 0 50px -4px var(--rb-glow),
+    var(--shadow-lg);
+}
+
+.page-surface {
+  position: relative;
+  border-radius: calc(var(--rb-radius) - 2px);
+  background: var(--bg-elevated);
+  padding: clamp(1.4rem, 3.2vw, 3rem);
+  z-index: 1;
+  overflow: clip;
+}
+
+/* Animated luminous corner highlights */
+.rb-corner {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  pointer-events: none;
+  z-index: 3;
+  opacity: 0.85;
+  animation: rb-corner-pulse 3.2s ease-in-out infinite;
+}
+.rb-corner--tl { top: 8px; left: 8px; border-top: 2px solid var(--rb-c1); border-left: 2px solid var(--rb-c1); border-top-left-radius: 14px; }
+.rb-corner--tr { top: 8px; right: 8px; border-top: 2px solid var(--rb-c2); border-right: 2px solid var(--rb-c2); border-top-right-radius: 14px; animation-delay: 0.8s; }
+.rb-corner--br { bottom: 8px; right: 8px; border-bottom: 2px solid var(--rb-c3); border-right: 2px solid var(--rb-c3); border-bottom-right-radius: 14px; animation-delay: 1.6s; }
+.rb-corner--bl { bottom: 8px; left: 8px; border-bottom: 2px solid var(--rb-c1); border-left: 2px solid var(--rb-c1); border-bottom-left-radius: 14px; animation-delay: 2.4s; }
+
+/* Card-level dynamic hover border effect */
+.glow-card {
+  position: relative;
+  border-radius: 18px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.25s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.glow-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--rb-c1, var(--brand-sky));
+  box-shadow: 0 12px 30px -10px var(--rb-glow, rgba(56, 189, 248, 0.3));
+}
+
+/* ── UNIQUE PER-PAGE RUNNING BORDER CONFIGURATIONS ── */
+.rb-home         { --rb-c1: #06b6d4; --rb-c2: #3b82f6; --rb-c3: #8b5cf6; --rb-glow: rgba(6, 182, 212, 0.4); --rb-speed: 6.5s; }
+.rb-about        { --rb-c1: #8b5cf6; --rb-c2: #6366f1; --rb-c3: #38bdf8; --rb-glow: rgba(139, 92, 246, 0.38); --rb-speed: 8s; }
+.rb-features     { --rb-c1: #3b82f6; --rb-c2: #00d4ff; --rb-c3: #2563eb; --rb-glow: rgba(59, 130, 246, 0.42); --rb-speed: 5.8s; }
+.rb-download     { --rb-c1: #10b981; --rb-c2: #06b6d4; --rb-c3: #34d399; --rb-glow: rgba(16, 185, 129, 0.4); --rb-speed: 6s; }
+.rb-installation { --rb-c1: #2563eb; --rb-c2: #38bdf8; --rb-c3: #1d4ed8; --rb-glow: rgba(56, 189, 248, 0.38); --rb-speed: 7.2s; }
+.rb-docs         { --rb-c1: #38bdf8; --rb-c2: #6366f1; --rb-c3: #0ea5e9; --rb-glow: rgba(56, 189, 248, 0.3); --rb-speed: 9s; }
+.rb-accounts     { --rb-c1: #0ea5e9; --rb-c2: #818cf8; --rb-c3: #06b6d4; --rb-glow: rgba(14, 165, 233, 0.36); --rb-speed: 7.5s; }
+.rb-import       { --rb-c1: #a855f7; --rb-c2: #38bdf8; --rb-c3: #6366f1; --rb-glow: rgba(168, 85, 247, 0.36); --rb-speed: 6.8s; }
+.rb-backup       { --rb-c1: #14b8a6; --rb-c2: #3b82f6; --rb-c3: #10b981; --rb-glow: rgba(20, 184, 166, 0.38); --rb-speed: 7.4s; }
+.rb-security     { --rb-c1: #00e5ff; --rb-c2: #0284c7; --rb-c3: #22d3ee; --rb-glow: rgba(0, 229, 255, 0.44); --rb-speed: 5.5s; }
+.rb-changelog    { --rb-c1: #a78bfa; --rb-c2: #c084fc; --rb-c3: #38bdf8; --rb-glow: rgba(167, 139, 250, 0.38); --rb-speed: 8.2s; }
+.rb-faq          { --rb-c1: #60a5fa; --rb-c2: #93c5fd; --rb-c3: #6366f1; --rb-glow: rgba(96, 165, 250, 0.32); --rb-speed: 8.8s; }
+.rb-trouble      { --rb-c1: #f59e0b; --rb-c2: #38bdf8; --rb-c3: #fbbf24; --rb-glow: rgba(245, 158, 11, 0.32); --rb-speed: 7.6s; }
+.rb-support      { --rb-c1: #6366f1; --rb-c2: #38bdf8; --rb-c3: #818cf8; --rb-glow: rgba(99, 102, 241, 0.38); --rb-speed: 7s; }
+.rb-contribute   { --rb-c1: #22d3ee; --rb-c2: #10b981; --rb-c3: #6366f1; --rb-glow: rgba(34, 211, 238, 0.36); --rb-speed: 6.6s; }
+.rb-company      { --rb-c1: #eab308; --rb-c2: #3b82f6; --rb-c3: #f59e0b; --rb-glow: rgba(234, 179, 8, 0.36); --rb-speed: 7.8s; }
+
+@keyframes rb-rotate {
+  to { --rb-angle: 360deg; }
+}
+
+@keyframes rb-streak {
+  0%   { background-position: 0% 0, 100% 100%; }
+  100% { background-position: 100% 0, 0% 100%; }
+}
+
+@keyframes rb-pulse {
+  0%, 100% { opacity: 0.3; }
+  50%      { opacity: 0.52; }
+}
+
+@keyframes rb-corner-pulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50%      { opacity: 1; transform: scale(1.06); }
+}
+
+/* Reduced-motion accessibility mode (OS preference OR manual toggle) */
+@media (prefers-reduced-motion: reduce) {
+  .page-perimeter,
+  .page-perimeter::before,
+  .page-perimeter::after,
+  .rb-corner {
+    animation: none !important;
+  }
+  .page-perimeter {
+    background: linear-gradient(135deg, var(--rb-c1), var(--rb-c2), var(--rb-c3));
+  }
+  .page-perimeter::after {
+    display: none;
+  }
+}
+
+html.reduced-motion .page-perimeter,
+html.reduced-motion .page-perimeter::before,
+html.reduced-motion .page-perimeter::after,
+html.reduced-motion .rb-corner {
+  animation: none !important;
+}
+html.reduced-motion .page-perimeter {
+  background: linear-gradient(135deg, var(--rb-c1), var(--rb-c2), var(--rb-c3));
+}
+html.reduced-motion .page-perimeter::after {
+  display: none;
+}
+
+/* Fallback for older browsers without @property */
+@supports not (background: conic-gradient(from 0deg, red, blue)) {
+  .page-perimeter {
+    border: 2px solid var(--rb-c1);
+  }
+}
